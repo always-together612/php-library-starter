@@ -1,9 +1,9 @@
 <?php
 
 /**
- * This file is part of ramsey/php-library-skeleton
+ * This file is part of ramsey/php-library-starter-kit
  *
- * ramsey/php-library-skeleton is open source software: you can
+ * ramsey/php-library-starter-kit is open source software: you can
  * distribute it and/or modify it under the terms of the MIT License
  * (the "License"). You may not use this file except in
  * compliance with the License.
