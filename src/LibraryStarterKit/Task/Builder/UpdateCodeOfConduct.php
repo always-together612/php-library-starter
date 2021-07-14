@@ -49,14 +49,14 @@ class UpdateCodeOfConduct extends Builder
         $codeOfConductTemplate .= $this->getAnswers()->codeOfConduct ?? '';
         $codeOfConductTemplate .= '.md.twig';
 
-        $changelog = $this->getEnvironment()->getTwigEnvironment()->render(
+        $codeOfConduct = $this->getEnvironment()->getTwigEnvironment()->render(
             $codeOfConductTemplate,
             $this->getAnswers()->getArrayCopy(),
         );
 
         $this->getEnvironment()->getFilesystem()->dumpFile(
             $this->getEnvironment()->path('CODE_OF_CONDUCT.md'),
-            $changelog,
+            $codeOfConduct,
         );
     }
 }
